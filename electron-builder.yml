@@ -1,0 +1,41 @@
+appId: com.subtitlestudio.app
+productName: Subtitle Studio
+copyright: Copyright © 2026 Subtitle Studio
+
+directories:
+  output: release
+  buildResources: resources
+
+# El renderer y el proceso principal van compilados; electron-builder añade
+# automáticamente las dependencias de producción (solo @remotion/renderer y su
+# árbol, necesarias para exportar en la app empaquetada).
+files:
+  - dist-electron/**/*
+  - dist/renderer/**/*
+
+# Remotion ejecuta binarios nativos y resuelve rutas reales del sistema
+# (chmod/exec del compositor), así que el paquete se distribuye sin asar.
+asar: false
+
+# El bundle de Remotion se genera en `pnpm build` y se sirve como recurso real.
+extraResources:
+  - from: dist/remotion-bundle
+    to: remotion-bundle
+
+artifactName: ${name}-${version}.${ext}
+
+linux:
+  icon: icons/icon.svg
+  category: AudioVideo
+  synopsis: Subtítulos dinámicos con IA para videos.
+  description: >-
+    Aplicación de escritorio local para transcribir videos con IA y crear
+    subtítulos dinámicos profesionales sincronizados palabra por palabra.
+  # Requerido por el formato deb: reemplazar por los datos reales antes de distribuir.
+  maintainer: Subtitle Studio Dev <dev@subtitlestudio.local>
+  vendor: Subtitle Studio
+  # Asocia la ventana (WM_CLASS) con la entrada .desktop del menú de Linux Mint.
+  syncDesktopName: true
+  target:
+    - deb
+    - AppImage

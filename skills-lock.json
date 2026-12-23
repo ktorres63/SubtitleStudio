@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "accessibility": {
+      "computedHash": "",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "autoskills-registry"
+    },
+    "ponytail": {
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    },
+    "react-best-practices": {
+      "computedHash": "",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "autoskills-registry"
+    },
+    "remotion-best-practices": {
+      "computedHash": "",
+      "source": "remotion-dev/skills",
+      "sourceType": "autoskills-registry"
+    },
+    "tailwind-css-patterns": {
+      "computedHash": "",
+      "source": "giuseppe-trisciuoglio/developer-kit",
+      "sourceType": "autoskills-registry"
+    },
+    "vite": {
+      "computedHash": "",
+      "source": "antfu/skills",
+      "sourceType": "autoskills-registry"
+    }
+  },
+  "version": 2
+}

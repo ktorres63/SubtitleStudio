@@ -1,0 +1,8 @@
+allowBuilds:
+  electron: true
+  esbuild: true
+  # Solo necesario para instaladores de Windows (Squirrel); no se usa en Linux.
+  electron-winstaller: false
+  # La inferencia Whisper corre en el renderer con onnxruntime-web (WASM/WebGPU).
+  onnxruntime-node: false
+  protobufjs: false
